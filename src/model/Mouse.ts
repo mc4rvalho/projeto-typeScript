@@ -9,15 +9,16 @@ export class Mouse extends Product {
     this._dpi = dpi;
   }
 
-  public get switch() {
+  public get dpi() {
     return this._dpi;
   }
 
-  public set switch(dpi: string) {
+  public set dpi(dpi: string) {
     this._dpi = dpi;
   }
 
   public view(): void {
-    
+    super.view();
+    console.log(`DPI: ${this._dpi}`);
   }
 }

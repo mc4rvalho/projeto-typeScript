@@ -88,6 +88,14 @@ export abstract class Product {
         break;
     }
 
-    console.log(`[ID: ${this._id}] | Produto: ${this._name} | Cor: ${this._color} | Modelo: ${this.model} | Preço: ${this._value.toFixed(2)}`);
+    console.log(`\n\n*****************************************************`);
+    console.log("Dados do Produto:");
+    console.log("*****************************************************");
+    console.log(`ID: ${this._id}`);
+    console.log(`Produto: ${this._name}`);
+    console.log(`Tipo: ${type}`);
+    console.log(`Modelo: ${this.model}`);
+    console.log(`Cor: ${this._color}`);
+    console.log(`Preço: R$ ${this._value.toFixed(2)}`);
   }
 }

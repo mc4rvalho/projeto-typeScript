@@ -9,7 +9,7 @@ export class Screen extends Product {
     this._inches = inches;
   }
 
-  public get inches():string {
+  public get inches(): string {
     return this._inches;
   }
 

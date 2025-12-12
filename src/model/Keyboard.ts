@@ -1,7 +1,7 @@
 import { Product } from "./Product";
 
 export class Keyboard extends Product {
-  
+
   private _keyboardSwitch: string;
 
   constructor(id: number, name: string, type: number, model: string, color: string, value: number, keyboardSwitch: string) {
@@ -10,11 +10,11 @@ export class Keyboard extends Product {
   }
 
   public get keyboardSwitch() {
-    return this._keyboardSwitch = this.keyboardSwitch;
+    return this._keyboardSwitch;
   }
 
   public set keyboardSwitch(keyboardSwitch: string) {
-    this._keyboardSwitch = this.keyboardSwitch;
+    this._keyboardSwitch = keyboardSwitch;
   }
 
   public view(): void {
