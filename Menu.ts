@@ -1,9 +1,12 @@
 import read = require("readline-sync");
 import { colors } from "./src/util/Colors";
+import { Mouse } from "./src/model/Mouse";
 
 export function main() {
 
-  let option: number;
+  let option, id, type, value: number;
+  let name, color, dpi, inches, keyboardSwitch: string;
+  const typeProducts = ['Monitor', 'Mouse', 'Teclado'];
 
   while (true) {
 
@@ -36,6 +39,15 @@ export function main() {
     switch (option) {
       case 1:
         console.log(colors.fg.bluestrong, "\n\nCriar Produto\n\n", colors.reset);
+
+        console.log("Digite o nome do produto: ");
+        name = read.question("");
+
+        console.log("Digite o tipo do produto: ");
+        type = read.keyInSelect(typeProducts, "", { cancel: false }) + 1;
+
+        console.log();
+        value = read.questionFloat("");
 
         break;
       case 2:
